@@ -58,7 +58,7 @@ Common mistakes:
 
 ## 3. F-strings
 
-F-strings format text and variables using `f"..."` and `{}`.
+F-strings format text and variables using `f\"...\"` and `{}`.
 
 ```python
 name = "Asha"
@@ -146,7 +146,7 @@ Expected output:
 
 ```text
 hello
-hello  
+hello
   hello
 ```
 

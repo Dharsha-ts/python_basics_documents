@@ -231,7 +231,7 @@ Expected output:
 ['Study']
 ```
 
-The basic syntax is `[output_expression for item in iterable if condition]`.
+The basic syntax is `[output_expression for item in iterable if condition]`. Comprehensions are useful for filtering and transforming lists.
 
 Common mistakes:
 
@@ -267,7 +267,7 @@ Task added.
 5. `complete_task()` changes the selected dictionary's `done` value.
 6. `delete_task()` removes a dictionary with `pop()`.
 7. `show_open_tasks()` uses a list comprehension to filter incomplete tasks.
-8. `show_sorted_tasks()` uses `sorted()` without changing the original list.
+8. `sort_tasks()` uses `sorted()` without changing the original list.
 9. The menu loop uses `while True`, `continue`, and `break` for repeated or exit actions.
 
 Run it from the repository root:

@@ -115,7 +115,7 @@ Expected output:
 ```text
 Asha
 20
-Person(name='Asha', age=20)
+Person(name='Asha', age='20')
 ```
 
 Named tuples provide readable attribute access while remaining tuples.
@@ -253,12 +253,13 @@ testing
 ### How the POC works
 
 1. `clean_records()` converts each record to lowercase and removes leading/trailing spaces.
-2. Empty records are removed with a loop and `dict.fromkeys()` preserves the first occurrence.
-3. `tuple` packing and unpacking demonstrate fixed record storage.
-4. `namedtuple` stores a tag dataset with a name and set.
-5. `compare_tags()` uses `&`, `-`, and `|` for intersection and differences.
-6. `set` comprehensions normalize and collect tags.
-7. `main()` prints sorted results so set output has a stable display order.
+2. Empty records are removed with a list comprehension.
+3. `dict.fromkeys()` preserves the first occurrence while removing duplicates.
+4. `tuple` packing and unpacking demonstrate fixed record storage.
+5. `namedtuple` stores a tag dataset with a name and set.
+6. `compare_tags()` uses `&`, `-`, and `|` for intersection and differences.
+7. `set` comprehensions normalize and collect tags.
+8. `main()` prints sorted results so set output has a stable display order.
 
 Run it from the repository root:
 
