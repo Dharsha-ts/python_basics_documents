@@ -1,0 +1,11 @@
+Ticket queue:
+T-101 -> T-102 -> T-103
+Served: T-101
+Served: T-102
+Service history (most recent first):
+T-102 -> T-101
+Restored: T-102
+Ticket queue:
+T-102 -> T-103
+Service history (most recent first):
+T-101
